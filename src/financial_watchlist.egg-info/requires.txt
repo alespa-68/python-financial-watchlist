@@ -1,0 +1,8 @@
+pandas
+numpy
+yfinance
+fastapi
+uvicorn
+
+[dev]
+pytest
