@@ -1,0 +1,29 @@
+
+# Ambiente virtuale
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# File temporanei
+*.log
+*.tmp
+
+# Configurazioni locali
+.env
+.env.*
+
+# Report generati
+data/valutazione_titoli.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
